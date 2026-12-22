@@ -1,6 +1,6 @@
-[gd_resource type="Resource" script_class="WFCTilePalette" format=3]
+[gd_resource type="Resource" script_class="WFCTilePalette" format=3 uid="uid://cx7gi1nljkujd"]
 
-[ext_resource type="Script" path="res://Assets/Scripts/WFC/wfc_tile_palette.gd" id="1_26kvd"]
+[ext_resource type="Script" uid="uid://7x4q0a6ha5gw" path="res://Assets/Scripts/WFC/wfc_tile_palette.gd" id="1_26kvd"]
 
 [resource]
 resource_name = "BloeckeTilePalette"

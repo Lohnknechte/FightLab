@@ -108,11 +108,12 @@ func _apply_armor() -> void:
 	var armor: Dictionary = state.get_selected_option(&"armor")
 	if armor.is_empty():
 		return
+	var armor_resource = load(armor["ressource_path"])
 
-	_damage_reduction = clampf(float(armor.get("damage_reduction", 0.0)), 0.0, 1.0)
-	speed *= float(armor.get("speed_mult", 1.0))
-	jump_velocity *= float(armor.get("jump_mult", 1.0))
-	max_health = int(armor.get("max_health", max_health))
+	_damage_reduction = clampf(armor_resource.damage_reduction, 0.0, 1.0)
+	speed *= float(armor_resource.speed_mult)
+	jump_velocity *= float(armor_resource.jump_mult)
+	max_health = int(armor_resource.max_health)
 
 
 ## Reads the confirmed selection from the LoadoutState autoload (if present)

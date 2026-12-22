@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ArmorData" format=3 uid="uid://ckocp41rtvo5k"]
+
+[ext_resource type="Script" uid="uid://bujy1s3obf7xf" path="res://Assets/Scripts/Armor/armor_source/armor_data.gd" id="1_m11f2"]
+
+[resource]
+script = ExtResource("1_m11f2")
+damage_reduction = 0.05
+speed_mult = 1.0
+jump_mult = 1.0
+max_health = 150
+metadata/_custom_type_script = "uid://bujy1s3obf7xf"

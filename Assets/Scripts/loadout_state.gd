@@ -29,10 +29,10 @@ const OPTIONS := {
 		{"id": "poison", "label": "Poison", "resource_path": "res://Assets/Scripts/Status_effects/poison.tres", "icon": "res://Assets/Sprites/Effects/Poison.png"},
 	],
 	&"armor": [
-		{"id": "nackabazi", "label": "Nackabazi", "icon": "res://Assets/Sprites/ui/ruestung/nackabazi.png", "damage_reduction": 0.0, "speed_mult": 1.2, "jump_mult": 1.15, "max_health": 100},
-		{"id": "lauch", "label": "Lauch", "icon": "res://Assets/Sprites/ui/ruestung/lauch.png", "damage_reduction": 0.05, "speed_mult": 1.0, "jump_mult": 1.0, "max_health": 150},
-		{"id": "loser", "label": "Loser", "icon": "res://Assets/Sprites/ui/ruestung/loser.png", "damage_reduction": 0.10, "speed_mult": 0.8, "jump_mult": 0.85, "max_health": 200},
-		{"id": "gehsteigpanzer", "label": "Gehsteigpanzer", "icon": "res://Assets/Sprites/ui/ruestung/gehsteigpanzer.png", "damage_reduction": 0.20, "speed_mult": 0.5, "jump_mult": 0.6, "max_health": 250},
+		{"id": "nackabazi", "label": "Nackabazi", "ressource_path": "res://Assets/Scripts/Armor/Instance/nackabazi/armor_nackabazi_data.tres", "icon": "res://Assets/Sprites/ui/ruestung/nackabazi.png"},
+		{"id": "lauch", "label": "Lauch", "ressource_path": "res://Assets/Scripts/Armor/Instance/lauch/armor_lauch_data.tres", "icon": "res://Assets/Sprites/ui/ruestung/lauch.png"},
+		{"id": "loser", "label": "Loser", "ressource_path": "res://Assets/Scripts/Armor/Instance/loser/armor_loser_data.tres", "icon": "res://Assets/Sprites/ui/ruestung/loser.png"},
+		{"id": "gehsteigpanzer", "label": "Gehsteigpanzer", "ressource_path": "res://Assets/Scripts/Armor/Instance/gehsteigpanzer/armor_gehsteigpanzer_data.tres", "icon": "res://Assets/Sprites/ui/ruestung/gehsteigpanzer.png"},
 	],
 }
 

@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://cfjev5nm4ml67" path="res://Assets/Scripts/Levels/level03_generated.gd" id="1_level"]
 [ext_resource type="PackedScene" uid="uid://bu2t6avjf6485" path="res://src/scenes/Tilemap.tscn" id="2_tilemap"]
 [ext_resource type="Script" uid="uid://drfiaqmf27nqo" path="res://Assets/Scripts/WFC/wfc_level_generator.gd" id="3_generator"]
-[ext_resource type="Resource" path="res://Assets/Scripts/WFC/RuleSets/arena_rule_set.tres" id="4_rules"]
+[ext_resource type="Resource" uid="uid://cchr1o1vrm8el" path="res://Assets/Scripts/WFC/RuleSets/arena_rule_set.tres" id="4_rules"]
 [ext_resource type="PackedScene" uid="uid://2wp52upgfki3" path="res://src/scenes/player.tscn" id="5_player"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_deathzone"]

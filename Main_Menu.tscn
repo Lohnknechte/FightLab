@@ -115,4 +115,5 @@ layout_mode = 1
 [node name="LobbyList" parent="." unique_id=418773272 instance=ExtResource("8_lobby")]
 layout_mode = 1
 
-[node name="LevelMenu" parent="." instance=ExtResource("9_level")]
+[node name="LevelMenu" parent="." unique_id=1410920699 instance=ExtResource("9_level")]
+layout_mode = 1
