@@ -1,6 +1,6 @@
-[gd_scene load_steps=6 format=3]
+[gd_scene format=3 uid="uid://da133ek2cf4cc"]
 
-[ext_resource type="Script" path="res://Assets/Scripts/UI/profile_menu.gd" id="1_script"]
+[ext_resource type="Script" uid="uid://cd6gnxipakqae" path="res://Assets/Scripts/UI/profile_menu.gd" id="1_script"]
 [ext_resource type="FontFile" uid="uid://e377swnyfu56" path="res://Assets/fonts/alagard/alagard.ttf" id="2_font"]
 
 [sub_resource type="StyleBoxFlat" id="PanelStyle"]
@@ -15,6 +15,13 @@ corner_radius_top_right = 18
 corner_radius_bottom_right = 18
 corner_radius_bottom_left = 18
 
+[sub_resource type="StyleBoxFlat" id="ItemStyle"]
+bg_color = Color(0.09, 0.1, 0.15, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
 [sub_resource type="StyleBoxFlat" id="SectionStyle"]
 bg_color = Color(0.055, 0.062, 0.09, 0.9)
 border_width_left = 1
@@ -27,14 +34,7 @@ corner_radius_top_right = 10
 corner_radius_bottom_right = 10
 corner_radius_bottom_left = 10
 
-[sub_resource type="StyleBoxFlat" id="ItemStyle"]
-bg_color = Color(0.09, 0.1, 0.15, 1)
-corner_radius_top_left = 6
-corner_radius_top_right = 6
-corner_radius_bottom_right = 6
-corner_radius_bottom_left = 6
-
-[node name="ProfileMenu" type="Control"]
+[node name="ProfileMenu" type="Control" unique_id=1240328354]
 visible = false
 layout_mode = 3
 anchors_preset = 15
@@ -42,10 +42,9 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-mouse_filter = 0
 script = ExtResource("1_script")
 
-[node name="Dim" type="ColorRect" parent="."]
+[node name="Dim" type="ColorRect" parent="." unique_id=1364570464]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -54,7 +53,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.015, 0.018, 0.03, 0.82)
 
-[node name="Center" type="CenterContainer" parent="."]
+[node name="Center" type="CenterContainer" parent="." unique_id=355971117]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -66,23 +65,23 @@ offset_bottom = -28.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Panel" type="PanelContainer" parent="Center"]
+[node name="Panel" type="PanelContainer" parent="Center" unique_id=66233755]
 custom_minimum_size = Vector2(920, 540)
 layout_mode = 2
 theme_override_styles/panel = SubResource("PanelStyle")
 
-[node name="Margin" type="MarginContainer" parent="Center/Panel"]
+[node name="Margin" type="MarginContainer" parent="Center/Panel" unique_id=559399594]
 layout_mode = 2
 theme_override_constants/margin_left = 28
 theme_override_constants/margin_top = 22
 theme_override_constants/margin_right = 28
 theme_override_constants/margin_bottom = 22
 
-[node name="Layout" type="VBoxContainer" parent="Center/Panel/Margin"]
+[node name="Layout" type="VBoxContainer" parent="Center/Panel/Margin" unique_id=2071832451]
 layout_mode = 2
 theme_override_constants/separation = 16
 
-[node name="Title" type="Label" parent="Center/Panel/Margin/Layout"]
+[node name="Title" type="Label" parent="Center/Panel/Margin/Layout" unique_id=1663081169]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.96, 0.74, 0.12, 1)
 theme_override_fonts/font = ExtResource("2_font")
@@ -90,15 +89,15 @@ theme_override_font_sizes/font_size = 36
 text = "PROFILE"
 horizontal_alignment = 1
 
-[node name="Header" type="PanelContainer" parent="Center/Panel/Margin/Layout"]
+[node name="Header" type="PanelContainer" parent="Center/Panel/Margin/Layout" unique_id=749223509]
 layout_mode = 2
 theme_override_styles/panel = SubResource("ItemStyle")
 
-[node name="Row" type="HBoxContainer" parent="Center/Panel/Margin/Layout/Header"]
+[node name="Row" type="HBoxContainer" parent="Center/Panel/Margin/Layout/Header" unique_id=1955615717]
 layout_mode = 2
 theme_override_constants/separation = 18
 
-[node name="Avatar" type="Label" parent="Center/Panel/Margin/Layout/Header/Row"]
+[node name="Avatar" type="Label" parent="Center/Panel/Margin/Layout/Header/Row" unique_id=1294397234]
 custom_minimum_size = Vector2(58, 58)
 layout_mode = 2
 theme_override_colors/font_color = Color(0.96, 0.74, 0.12, 1)
@@ -108,41 +107,41 @@ text = "P"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Identity" type="VBoxContainer" parent="Center/Panel/Margin/Layout/Header/Row"]
+[node name="Identity" type="VBoxContainer" parent="Center/Panel/Margin/Layout/Header/Row" unique_id=875727004]
 layout_mode = 2
 size_flags_horizontal = 3
 alignment = 1
 
-[node name="Caption" type="Label" parent="Center/Panel/Margin/Layout/Header/Row/Identity"]
+[node name="Caption" type="Label" parent="Center/Panel/Margin/Layout/Header/Row/Identity" unique_id=385479540]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.58, 0.62, 0.74, 1)
 theme_override_font_sizes/font_size = 13
 text = "PLAYER NAME"
 
-[node name="NameValue" type="Label" parent="Center/Panel/Margin/Layout/Header/Row/Identity"]
+[node name="NameValue" type="Label" parent="Center/Panel/Margin/Layout/Header/Row/Identity" unique_id=1515900918]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("2_font")
 theme_override_font_sizes/font_size = 27
 text = "Player"
 
-[node name="Loadout" type="Button" parent="Center/Panel/Margin/Layout/Header/Row"]
+[node name="Loadout" type="Button" parent="Center/Panel/Margin/Layout/Header/Row" unique_id=1517515243]
 custom_minimum_size = Vector2(170, 46)
 layout_mode = 2
 text = "EDIT LOADOUT"
 
-[node name="LevelBadge" type="VBoxContainer" parent="Center/Panel/Margin/Layout/Header/Row"]
+[node name="LevelBadge" type="VBoxContainer" parent="Center/Panel/Margin/Layout/Header/Row" unique_id=283115180]
 custom_minimum_size = Vector2(92, 58)
 layout_mode = 2
 alignment = 1
 
-[node name="Caption" type="Label" parent="Center/Panel/Margin/Layout/Header/Row/LevelBadge"]
+[node name="Caption" type="Label" parent="Center/Panel/Margin/Layout/Header/Row/LevelBadge" unique_id=478020042]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.58, 0.62, 0.74, 1)
 theme_override_font_sizes/font_size = 13
 text = "LEVEL"
 horizontal_alignment = 1
 
-[node name="LevelValue" type="Label" parent="Center/Panel/Margin/Layout/Header/Row/LevelBadge"]
+[node name="LevelValue" type="Label" parent="Center/Panel/Margin/Layout/Header/Row/LevelBadge" unique_id=972750720]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.96, 0.74, 0.12, 1)
 theme_override_fonts/font = ExtResource("2_font")
@@ -150,282 +149,282 @@ theme_override_font_sizes/font_size = 27
 text = "17"
 horizontal_alignment = 1
 
-[node name="Content" type="HBoxContainer" parent="Center/Panel/Margin/Layout"]
+[node name="Content" type="HBoxContainer" parent="Center/Panel/Margin/Layout" unique_id=189358571]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_constants/separation = 14
 
-[node name="Progression" type="PanelContainer" parent="Center/Panel/Margin/Layout/Content"]
+[node name="Progression" type="PanelContainer" parent="Center/Panel/Margin/Layout/Content" unique_id=389842802]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_styles/panel = SubResource("SectionStyle")
 
-[node name="Margin" type="MarginContainer" parent="Center/Panel/Margin/Layout/Content/Progression"]
+[node name="Margin" type="MarginContainer" parent="Center/Panel/Margin/Layout/Content/Progression" unique_id=93523513]
 layout_mode = 2
 theme_override_constants/margin_left = 14
 theme_override_constants/margin_top = 12
 theme_override_constants/margin_right = 14
 theme_override_constants/margin_bottom = 12
 
-[node name="Layout" type="VBoxContainer" parent="Center/Panel/Margin/Layout/Content/Progression/Margin"]
+[node name="Layout" type="VBoxContainer" parent="Center/Panel/Margin/Layout/Content/Progression/Margin" unique_id=945568470]
 layout_mode = 2
 theme_override_constants/separation = 8
 
-[node name="Title" type="Label" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout"]
+[node name="Title" type="Label" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout" unique_id=785823986]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("2_font")
 theme_override_font_sizes/font_size = 22
 text = "PROGRESSION & UNLOCKS"
 horizontal_alignment = 1
 
-[node name="LevelRow" type="HBoxContainer" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout"]
+[node name="LevelRow" type="HBoxContainer" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout" unique_id=1352465875]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout/LevelRow"]
+[node name="Label" type="Label" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout/LevelRow" unique_id=1085705223]
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Current Level"
 
-[node name="Value" type="Label" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout/LevelRow"]
+[node name="Value" type="Label" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout/LevelRow" unique_id=1589618312]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.96, 0.74, 0.12, 1)
 text = "17"
 
-[node name="Experience" type="ProgressBar" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout"]
+[node name="Experience" type="ProgressBar" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout" unique_id=1291187792]
 custom_minimum_size = Vector2(0, 20)
 layout_mode = 2
 value = 65.0
 show_percentage = false
 
-[node name="ExperienceText" type="Label" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout"]
+[node name="ExperienceText" type="Label" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout" unique_id=719328150]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.68, 0.71, 0.82, 1)
 text = "650 / 1000 XP until Level 18"
 horizontal_alignment = 1
 
-[node name="NextUnlocks" type="Label" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout"]
+[node name="NextUnlocks" type="Label" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout" unique_id=1129874563]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("2_font")
 theme_override_font_sizes/font_size = 18
 text = "NEXT UNLOCKS"
 
-[node name="UnlockList" type="VBoxContainer" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout"]
+[node name="UnlockList" type="VBoxContainer" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout" unique_id=1101222331]
 layout_mode = 2
 theme_override_constants/separation = 6
 
-[node name="UnlockLevel18" type="PanelContainer" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout/UnlockList"]
+[node name="UnlockLevel18" type="PanelContainer" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout/UnlockList" unique_id=533261631]
 layout_mode = 2
 theme_override_styles/panel = SubResource("ItemStyle")
 
-[node name="Row" type="HBoxContainer" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout/UnlockList/UnlockLevel18"]
+[node name="Row" type="HBoxContainer" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout/UnlockList/UnlockLevel18" unique_id=834127385]
 layout_mode = 2
 theme_override_constants/separation = 8
 
-[node name="Level" type="Label" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout/UnlockList/UnlockLevel18/Row"]
+[node name="Level" type="Label" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout/UnlockList/UnlockLevel18/Row" unique_id=1485125000]
 custom_minimum_size = Vector2(72, 0)
 layout_mode = 2
 text = "LVL 18"
 
-[node name="Item" type="Label" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout/UnlockList/UnlockLevel18/Row"]
+[node name="Item" type="Label" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout/UnlockList/UnlockLevel18/Row" unique_id=88233496]
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Plasma Blade"
 
-[node name="Type" type="Label" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout/UnlockList/UnlockLevel18/Row"]
+[node name="Type" type="Label" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout/UnlockList/UnlockLevel18/Row" unique_id=814525374]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.58, 0.62, 0.74, 1)
 text = "Weapon"
 
-[node name="UnlockLevel20" type="PanelContainer" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout/UnlockList"]
+[node name="UnlockLevel20" type="PanelContainer" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout/UnlockList" unique_id=47144575]
 layout_mode = 2
 theme_override_styles/panel = SubResource("ItemStyle")
 
-[node name="Row" type="HBoxContainer" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout/UnlockList/UnlockLevel20"]
+[node name="Row" type="HBoxContainer" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout/UnlockList/UnlockLevel20" unique_id=1399558551]
 layout_mode = 2
 theme_override_constants/separation = 8
 
-[node name="Level" type="Label" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout/UnlockList/UnlockLevel20/Row"]
+[node name="Level" type="Label" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout/UnlockList/UnlockLevel20/Row" unique_id=312825770]
 custom_minimum_size = Vector2(72, 0)
 layout_mode = 2
 text = "LVL 20"
 
-[node name="Item" type="Label" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout/UnlockList/UnlockLevel20/Row"]
+[node name="Item" type="Label" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout/UnlockList/UnlockLevel20/Row" unique_id=1930856301]
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Dash Mk II"
 
-[node name="Type" type="Label" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout/UnlockList/UnlockLevel20/Row"]
+[node name="Type" type="Label" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout/UnlockList/UnlockLevel20/Row" unique_id=1949587359]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.58, 0.62, 0.74, 1)
 text = "Gadget"
 
-[node name="UnlockLevel25" type="PanelContainer" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout/UnlockList"]
+[node name="UnlockLevel25" type="PanelContainer" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout/UnlockList" unique_id=767270211]
 layout_mode = 2
 theme_override_styles/panel = SubResource("ItemStyle")
 
-[node name="Row" type="HBoxContainer" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout/UnlockList/UnlockLevel25"]
+[node name="Row" type="HBoxContainer" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout/UnlockList/UnlockLevel25" unique_id=1864950117]
 layout_mode = 2
 theme_override_constants/separation = 8
 
-[node name="Level" type="Label" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout/UnlockList/UnlockLevel25/Row"]
+[node name="Level" type="Label" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout/UnlockList/UnlockLevel25/Row" unique_id=1471963594]
 custom_minimum_size = Vector2(72, 0)
 layout_mode = 2
 text = "LVL 25"
 
-[node name="Item" type="Label" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout/UnlockList/UnlockLevel25/Row"]
+[node name="Item" type="Label" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout/UnlockList/UnlockLevel25/Row" unique_id=406516280]
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Neon Armor"
 
-[node name="Type" type="Label" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout/UnlockList/UnlockLevel25/Row"]
+[node name="Type" type="Label" parent="Center/Panel/Margin/Layout/Content/Progression/Margin/Layout/UnlockList/UnlockLevel25/Row" unique_id=894993004]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.58, 0.62, 0.74, 1)
 text = "Cosmetic"
 
-[node name="Shop" type="PanelContainer" parent="Center/Panel/Margin/Layout/Content"]
+[node name="Shop" type="PanelContainer" parent="Center/Panel/Margin/Layout/Content" unique_id=1958226484]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_styles/panel = SubResource("SectionStyle")
 
-[node name="Margin" type="MarginContainer" parent="Center/Panel/Margin/Layout/Content/Shop"]
+[node name="Margin" type="MarginContainer" parent="Center/Panel/Margin/Layout/Content/Shop" unique_id=237084602]
 layout_mode = 2
 theme_override_constants/margin_left = 14
 theme_override_constants/margin_top = 12
 theme_override_constants/margin_right = 14
 theme_override_constants/margin_bottom = 12
 
-[node name="Layout" type="VBoxContainer" parent="Center/Panel/Margin/Layout/Content/Shop/Margin"]
+[node name="Layout" type="VBoxContainer" parent="Center/Panel/Margin/Layout/Content/Shop/Margin" unique_id=1391200305]
 layout_mode = 2
 theme_override_constants/separation = 8
 
-[node name="Header" type="HBoxContainer" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout"]
+[node name="Header" type="HBoxContainer" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout" unique_id=1313618973]
 layout_mode = 2
 
-[node name="Title" type="Label" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/Header"]
+[node name="Title" type="Label" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/Header" unique_id=1865635326]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_fonts/font = ExtResource("2_font")
 theme_override_font_sizes/font_size = 22
 text = "SHOP"
 
-[node name="Currency" type="Label" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/Header"]
+[node name="Currency" type="Label" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/Header" unique_id=404561984]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.96, 0.74, 0.12, 1)
 text = "Coins: 2,450"
 
-[node name="Hint" type="Label" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout"]
+[node name="Hint" type="Label" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout" unique_id=650645962]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.58, 0.62, 0.74, 1)
 text = "Example offers - replace with real items later"
 
-[node name="ItemList" type="VBoxContainer" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout"]
+[node name="ItemList" type="VBoxContainer" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout" unique_id=1359675832]
 layout_mode = 2
 theme_override_constants/separation = 6
 
-[node name="WeaponOffer" type="PanelContainer" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList"]
+[node name="WeaponOffer" type="PanelContainer" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList" unique_id=203309550]
 layout_mode = 2
 theme_override_styles/panel = SubResource("ItemStyle")
 
-[node name="Row" type="HBoxContainer" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/WeaponOffer"]
+[node name="Row" type="HBoxContainer" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/WeaponOffer" unique_id=1088653794]
 layout_mode = 2
 theme_override_constants/separation = 8
 
-[node name="Info" type="VBoxContainer" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/WeaponOffer/Row"]
+[node name="Info" type="VBoxContainer" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/WeaponOffer/Row" unique_id=1816382140]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="Name" type="Label" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/WeaponOffer/Row/Info"]
+[node name="Name" type="Label" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/WeaponOffer/Row/Info" unique_id=1151880791]
 layout_mode = 2
 text = "Frost Rifle"
 
-[node name="Type" type="Label" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/WeaponOffer/Row/Info"]
+[node name="Type" type="Label" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/WeaponOffer/Row/Info" unique_id=932294626]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.58, 0.62, 0.74, 1)
 text = "Weapon"
 
-[node name="Price" type="Label" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/WeaponOffer/Row"]
+[node name="Price" type="Label" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/WeaponOffer/Row" unique_id=112104778]
 layout_mode = 2
 text = "1,200"
 vertical_alignment = 1
 
-[node name="Buy" type="Button" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/WeaponOffer/Row"]
+[node name="Buy" type="Button" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/WeaponOffer/Row" unique_id=1450615536]
 custom_minimum_size = Vector2(64, 36)
 layout_mode = 2
 tooltip_text = "Placeholder"
 disabled = true
 text = "Buy"
 
-[node name="GadgetOffer" type="PanelContainer" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList"]
+[node name="GadgetOffer" type="PanelContainer" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList" unique_id=476909903]
 layout_mode = 2
 theme_override_styles/panel = SubResource("ItemStyle")
 
-[node name="Row" type="HBoxContainer" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/GadgetOffer"]
+[node name="Row" type="HBoxContainer" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/GadgetOffer" unique_id=1859520712]
 layout_mode = 2
 theme_override_constants/separation = 8
 
-[node name="Info" type="VBoxContainer" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/GadgetOffer/Row"]
+[node name="Info" type="VBoxContainer" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/GadgetOffer/Row" unique_id=1621263066]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="Name" type="Label" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/GadgetOffer/Row/Info"]
+[node name="Name" type="Label" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/GadgetOffer/Row/Info" unique_id=1371649112]
 layout_mode = 2
 text = "Shield Drone"
 
-[node name="Type" type="Label" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/GadgetOffer/Row/Info"]
+[node name="Type" type="Label" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/GadgetOffer/Row/Info" unique_id=1704407922]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.58, 0.62, 0.74, 1)
 text = "Gadget"
 
-[node name="Price" type="Label" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/GadgetOffer/Row"]
+[node name="Price" type="Label" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/GadgetOffer/Row" unique_id=1717660576]
 layout_mode = 2
 text = "850"
 vertical_alignment = 1
 
-[node name="Buy" type="Button" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/GadgetOffer/Row"]
+[node name="Buy" type="Button" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/GadgetOffer/Row" unique_id=715092305]
 custom_minimum_size = Vector2(64, 36)
 layout_mode = 2
 tooltip_text = "Placeholder"
 disabled = true
 text = "Buy"
 
-[node name="CosmeticOffer" type="PanelContainer" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList"]
+[node name="CosmeticOffer" type="PanelContainer" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList" unique_id=668950150]
 layout_mode = 2
 theme_override_styles/panel = SubResource("ItemStyle")
 
-[node name="Row" type="HBoxContainer" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/CosmeticOffer"]
+[node name="Row" type="HBoxContainer" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/CosmeticOffer" unique_id=1244055454]
 layout_mode = 2
 theme_override_constants/separation = 8
 
-[node name="Info" type="VBoxContainer" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/CosmeticOffer/Row"]
+[node name="Info" type="VBoxContainer" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/CosmeticOffer/Row" unique_id=902040694]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="Name" type="Label" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/CosmeticOffer/Row/Info"]
+[node name="Name" type="Label" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/CosmeticOffer/Row/Info" unique_id=227070246]
 layout_mode = 2
 text = "Golden Trail"
 
-[node name="Type" type="Label" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/CosmeticOffer/Row/Info"]
+[node name="Type" type="Label" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/CosmeticOffer/Row/Info" unique_id=884443408]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.58, 0.62, 0.74, 1)
 text = "Cosmetic"
 
-[node name="Price" type="Label" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/CosmeticOffer/Row"]
+[node name="Price" type="Label" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/CosmeticOffer/Row" unique_id=2115180783]
 layout_mode = 2
 text = "500"
 vertical_alignment = 1
 
-[node name="Buy" type="Button" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/CosmeticOffer/Row"]
+[node name="Buy" type="Button" parent="Center/Panel/Margin/Layout/Content/Shop/Margin/Layout/ItemList/CosmeticOffer/Row" unique_id=996440791]
 custom_minimum_size = Vector2(64, 36)
 layout_mode = 2
 tooltip_text = "Placeholder"
 disabled = true
 text = "Buy"
 
-[node name="Footer" type="HBoxContainer" parent="Center/Panel/Margin/Layout"]
+[node name="Footer" type="HBoxContainer" parent="Center/Panel/Margin/Layout" unique_id=1146667527]
 layout_mode = 2
 alignment = 2
 
-[node name="Back" type="Button" parent="Center/Panel/Margin/Layout/Footer"]
+[node name="Back" type="Button" parent="Center/Panel/Margin/Layout/Footer" unique_id=1335084945]
 custom_minimum_size = Vector2(140, 42)
 layout_mode = 2
 text = "BACK TO MENU"

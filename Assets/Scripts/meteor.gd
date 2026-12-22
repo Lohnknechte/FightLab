@@ -105,14 +105,14 @@ func _trigger_explosion():
 	_spawn_vfx(explosion_pos, Color(0.668, 0.0, 0.131, 1.0), blast_radius, 0.4)
 
 	# AREA2D OFF
-	monitoring = false
-	monitorable = false
+	set_deferred("monitoring", true)
+	set_deferred("monitorble", false)
 
 	# RIGIDBODY OFF
-	parent_rigid.freeze = true
-	parent_rigid.gravity_scale = 0.0
-	parent_rigid.linear_velocity = Vector2.ZERO
-	parent_rigid.angular_velocity = 0.0
+	set_deferred("parent_rigid.freeze" , true)
+	set_deferred("parent_rigid.gravity_scale ", 0.0)
+	set_deferred("parent_rigid.linear_velocity", Vector2.ZERO)
+	set_deferred("parent_rigid.angular_velocity ", 0.0)
 
 	parent_rigid.collision_layer = 0
 	parent_rigid.collision_mask = 0
@@ -121,10 +121,10 @@ func _trigger_explosion():
 	# shapes OFF
 	for c in parent_rigid.get_children():
 		if c is CollisionShape2D or c is CollisionPolygon2D:
-			c.disabled = true
+			set_deferred("c.disabled ", true)
 
 		if c is Node2D:
-			c.visible = false
+			set_deferred("c.visible ", false)
 
 	await get_tree().physics_frame
 

@@ -32,7 +32,7 @@ func detonate():
 	if freeze:
 		return
 
-	freeze = true
+	set_deferred("freeze ", true)
 
 	# --------------------------
 	# CLEANUP MUSS IMMER PASSIEREN

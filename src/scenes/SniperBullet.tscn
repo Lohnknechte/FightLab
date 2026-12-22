@@ -1,16 +1,16 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://dfm1ixk4ka0ik"]
 
-[ext_resource type="Script" path="res://Assets/Scripts/bullet.gd" id="1_4f6tt"]
-[ext_resource type="Texture2D" path="res://Assets/Sprites/weapons/ammo/sniper/sniper_bullet.png" id="2_6g40w"]
+[ext_resource type="Script" uid="uid://5kdrw3r1nvrn" path="res://Assets/Scripts/bullet.gd" id="1_4f6tt"]
+[ext_resource type="Texture2D" uid="uid://clb8mgof0ik8h" path="res://Assets/Sprites/weapons/ammo/sniper/sniper_bullet.png" id="2_6g40w"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_6qdk2"]
 radius = 3.1622777
 
-[node name="SniperBullet" type="Area2D"]
+[node name="SniperBullet" type="Area2D" unique_id=1075761682]
 script = ExtResource("1_4f6tt")
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=560049554]
 texture = ExtResource("2_6g40w")
 
-[node name="BulletHitDetector" type="CollisionShape2D" parent="."]
+[node name="BulletHitDetector" type="CollisionShape2D" parent="." unique_id=1310724808]
 shape = SubResource("CircleShape2D_6qdk2")
